@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    font-family: sans-serif;
+}
+main{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading{
+    background-color: white;
+    text-align: center;
+    margin-bottom: 3rem;
+    box-shadow:5px 5px 30px rgb(219, 211, 211);
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+.piano{
+    height: 14rem;
+    width: 30rem;
+    background-color: black;
+    display: flex;
+    justify-content: space-evenly;
+    box-shadow:5px 5px 30px rgb(219, 211, 211);
+}
+
+.key{
+    text-align: center;
+    width: 100%;
+    background-color: white;
+    border: 1px solid black;
+    font-weight: bold;
+}
+
+.key p{
+    margin-top: 1rem;
+}
+
+.active {
+    background-color: rgb(201, 201, 201);
+    transform: translateY(5px);
+    transition:  0.1s;
+}
